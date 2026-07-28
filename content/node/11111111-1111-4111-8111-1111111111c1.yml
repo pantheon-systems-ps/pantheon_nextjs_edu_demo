@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111c1
+  bundle: edu_event
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-00000000003d: file
+default:
+  field_event_hero:
+    -
+      entity: aa000000-0000-4000-8000-00000000003d
+      alt: 'Visitors at the Charting the Open Web exhibition'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Exhibit: Charting the Open Web'
+  created:
+    -
+      value: 1779360000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>A special exhibition in the Pantheon Library traces the history of the open web, from the first hyperlink to today's decoupled architectures, through original documents, hardware, and interactive displays. Curated by the Department of History of Science with the University Libraries.</p><p>Free and open to the public. Guided tours every Thursday at 2 p.m.</p>"
+      format: basic_html
+      summary: 'A library exhibition on the history of the open web. Free and open to the public.'
+  field_event_date:
+    -
+      value: '2026-05-12'
+  field_location:
+    -
+      value: 'Pantheon University Library, Main Gallery'
+  field_virtual_event:
+    -
+      value: false
+  field_next_site:
+    -
+      target_id: edu

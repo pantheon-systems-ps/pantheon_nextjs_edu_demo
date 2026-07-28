@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111d5
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-00000000002a: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-00000000002a
+      alt: 'Pantheon University graduate students in academic regalia'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Graduate & Professional Programs'
+  created:
+    -
+      value: 1776600900
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/academics/graduate'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>Pantheon's graduate and professional schools prepare scholars and practitioners to lead in their fields. Master's and doctoral students work alongside faculty on research with real-world stakes, supported by generous funding.</p><h2>Degrees offered</h2><ul><li>Ph.D. programs across the arts, sciences, and engineering</li><li>Master's degrees in public health, education, and data science</li><li>Professional certificates and part-time study for working adults</li></ul><h2>Funding</h2><p>Every admitted Ph.D. student receives a full tuition fellowship and a living stipend for the duration of their program. Master's students are eligible for merit scholarships and assistantships.</p><h2>Interdisciplinary by design</h2><p>Graduate students can affiliate with any of Pantheon's centers and institutes, crossing school boundaries to pursue questions that don't fit a single discipline.</p>"
+      format: basic_html
+      summary: 'Fully funded Ph.D. programs and professional master''s degrees across Pantheon''s graduate schools.'
+  field_next_site:
+    -
+      target_id: edu

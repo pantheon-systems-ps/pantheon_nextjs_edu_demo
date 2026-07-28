@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111a2
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000022: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000022
+      alt: 'Students studying in a Pantheon University academic atrium'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Academics'
+  created:
+    -
+      value: 1776600200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/academics'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>Pantheon University offers more than 50 fields of study across the College, our graduate schools, and a growing catalog of online and lifelong-learning programs. A liberal-arts core anchors every undergraduate degree, pairing depth in a major with breadth across the sciences, humanities, and the arts.</p><h2>Schools</h2><ul><li>The College (undergraduate)</li><li>Graduate School of Arts &amp; Sciences</li><li>School of Engineering &amp; Applied Sciences</li><li>School of Public Health</li><li>School of Education</li></ul><h2>Learning beyond the classroom</h2><p>Small seminars, faculty-mentored research, and study-away programs are open to students from their first year. Pantheon Online extends select courses to learners around the world.</p>"
+      format: basic_html
+      summary: 'More than 50 fields of study across the College, graduate schools, and online programs.'
+  field_next_site:
+    -
+      target_id: edu

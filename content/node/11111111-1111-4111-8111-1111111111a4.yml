@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111a4
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000024: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000024
+      alt: 'Students relaxing on the Pantheon University quad'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Campus Life'
+  created:
+    -
+      value: 1776600400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/campus-life'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>Life at Pantheon happens in residential houses, on the quad, in studios and stacks, and across more than 400 student organizations. Every first-year joins a house community that stays with them through graduation, a home base for meals, traditions, and late-night problem sets.</p><h2>On campus</h2><ul><li>12 residential houses with resident faculty deans</li><li>The Pantheon Library system and the Hartwell Museum of Art</li><li>Division I athletics and an open intramural league</li><li>Student-run theaters, newspapers, makerspaces, and ensembles</li></ul><p>Belonging is intentional here: cultural centers, chaplaincies, and advising teams help every student find their people.</p>"
+      format: basic_html
+      summary: 'Residential houses, 400+ student organizations, museums, and athletics.'
+  field_next_site:
+    -
+      target_id: edu

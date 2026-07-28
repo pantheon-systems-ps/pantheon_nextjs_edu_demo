@@ -1,0 +1,17 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.edu_event.field_next_site
+    - node.type.edu_event
+  module:
+    - next
+id: node.edu_event
+site_resolver: entity_reference_field
+configuration:
+  field_name: field_next_site
+draft_enabled: true
+revalidator: path
+revalidator_configuration:
+  revalidate_page: true
+  additional_paths: ''

@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111b4
+  bundle: article
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000036: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000036
+      alt: 'The Pantheon Panthers celebrating a championship'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Panthers clinch conference title in overtime thriller'
+  created:
+    -
+      value: 1779500000
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>The Pantheon Panthers captured their first conference championship in a decade on Saturday, winning 78&ndash;75 in overtime before a sold-out home arena. A last-second block sent the game to the extra period, where a freshman guard scored seven of her nine points to seal it.</p><p>\"This team plays for each other,\" the head coach said afterward. \"That's why we win the close ones.\" The title earns Pantheon an automatic bid to the national tournament, its first appearance since 2016.</p>"
+      format: basic_html
+      summary: 'A last-second block and an overtime run give the Panthers their first conference title in a decade.'
+  field_next_site:
+    -
+      target_id: edu

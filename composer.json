@@ -1,0 +1,11 @@
+{
+    "name": "pantheon-systems-ps/pantheon_nextjs_edu_demo",
+    "type": "drupal-recipe",
+    "description": "Education vertical for the decoupled Next.js-on-Pantheon demo: registers the EDU front end (next_site) plus its menu and higher-ed demo content.",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "drupal/core": ">=10.4",
+        "drupal/next": "^2.1",
+        "pantheon-systems-ps/pantheon_nextjs_multi_demo": "^1.0"
+    }
+}

@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111e2
+  bundle: article
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-00000000003c: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-00000000003c
+      alt: 'Students in a Pantheon University AI classroom'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Pantheon Launches an AI-Across-the-Curriculum Initiative'
+  created:
+    -
+      value: 1779105600
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>Starting Fall 2026, every undergraduate program at Pantheon University will weave applied AI literacy into its core coursework. The initiative pairs hands-on labs with a new ethics-and-society sequence so graduates can build with AI responsibly, whatever their major.</p><p>Faculty will publish course materials and project showcases through this Next.js front end, with content managed in Drupal and revalidated on demand &mdash; new articles appear without a redeploy.</p>"
+      format: basic_html
+      summary: 'Applied AI literacy joins the core curriculum across every undergraduate program in Fall 2026.'
+  field_next_site:
+    -
+      target_id: edu

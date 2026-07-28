@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111e3
+  bundle: edu_event
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000044: file
+default:
+  field_event_hero:
+    -
+      entity: aa000000-0000-4000-8000-000000000044
+      alt: 'Prospective students at the Pantheon University open house'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Pantheon Spring Open House 2026'
+  created:
+    -
+      value: 1779192000
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>Prospective students and families are invited to Pantheon University's Spring Open House. Tour the campus, meet faculty, sit in on sample classes, and learn how our decoupled digital experience keeps you connected from application to graduation.</p><p>Sessions run all day with program-specific breakouts in the afternoon. Registration is encouraged but walk-ins are welcome.</p>"
+      format: basic_html
+      summary: 'Tour campus, meet faculty, and sample classes at Pantheon University''s Spring Open House.'
+  field_event_date:
+    -
+      value: '2026-04-18'
+  field_location:
+    -
+      value: 'Pantheon University, Main Quad, Pantheon, MN'
+  field_virtual_event:
+    -
+      value: false
+  field_next_site:
+    -
+      target_id: edu

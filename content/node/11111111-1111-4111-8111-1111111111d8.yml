@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111d8
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-00000000002d: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-00000000002d
+      alt: 'Students dining in a Pantheon University residence hall'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Housing & Dining'
+  created:
+    -
+      value: 1776601200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/campus-life/housing'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>Housing at Pantheon is built around 12 residential houses, each a mixed community of students from every year with its own dining hall, common rooms, and resident faculty dean. You'll be placed in a house before your first fall and it stays your home base through graduation.</p><h2>Living on campus</h2><ul><li>Guaranteed housing for all four undergraduate years</li><li>Singles, doubles, and suites; first-years live in dedicated entryways</li><li>Resident faculty deans and live-in advising staff in every house</li></ul><h2>Dining</h2><p>Every house dining hall serves all-you-care-to-eat meals with vegetarian, vegan, halal, and kosher options at every service. A single meal plan works across all houses, cafes, and the student center &mdash; and the dining team sources produce from regional farms.</p>"
+      format: basic_html
+      summary: 'Twelve residential houses with four-year guaranteed housing, resident deans, and all-campus dining.'
+  field_next_site:
+    -
+      target_id: edu

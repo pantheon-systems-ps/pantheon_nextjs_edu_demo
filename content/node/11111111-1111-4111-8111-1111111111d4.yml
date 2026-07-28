@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111d4
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000029: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000029
+      alt: 'An undergraduate seminar at Pantheon University'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Undergraduate Programs'
+  created:
+    -
+      value: 1776600800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/academics/undergraduate'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>Every Pantheon undergraduate earns a bachelor's degree grounded in the liberal arts. You'll choose from more than 50 majors while a shared intellectual core keeps your education broad &mdash; the writing seminar, quantitative reasoning, and a language of the world.</p><h2>Popular majors</h2><ul><li>Computer Science &amp; Data Science</li><li>Economics and Public Policy</li><li>Biology and Neuroscience</li><li>English, History, and Philosophy</li><li>Environmental Studies</li></ul><h2>How you'll learn</h2><p>Classes are small &mdash; the median seminar has 14 students &mdash; and faculty, not teaching assistants, lead them. You can design an interdisciplinary concentration, add a minor, or pair any major with hands-on research from your first year.</p><h2>Advising</h2><p>Each student is matched with a faculty adviser and a peer mentor who help map courses, research, and life after Pantheon.</p>"
+      format: basic_html
+      summary: 'A liberal-arts bachelor''s degree with 50+ majors, small seminars, and faculty-led teaching.'
+  field_next_site:
+    -
+      target_id: edu

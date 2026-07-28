@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111da
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-00000000002f: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-00000000002f
+      alt: 'The Pantheon Panthers celebrating on court'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Athletics'
+  created:
+    -
+      value: 1776601400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/athletics'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>The Pantheon Panthers field 33 varsity teams in NCAA Division I competition, and thousands more students play in club and intramural leagues. Whether you're chasing a conference title or just a good pickup game, there's a place for you.</p><h2>Panthers athletics</h2><ul><li>33 varsity programs across fall, winter, and spring seasons</li><li>A history of conference championships and scholar-athlete honors</li><li>Renovated arena, aquatics center, and outdoor track</li></ul><h2>Recreation for everyone</h2><p>The Recreation Center is free to all students, with fitness floors, courts, a climbing wall, and group classes. Intramural leagues run every term, and club sports travel to regional tournaments.</p><h2>Go Panthers</h2><p>Home games are free for students, and Homecoming each October fills the stadium with alumni, families, and the marching band.</p>"
+      format: basic_html
+      summary: '33 Division I Panthers teams plus club and intramural leagues, and a rec center free to all students.'
+  field_next_site:
+    -
+      target_id: edu

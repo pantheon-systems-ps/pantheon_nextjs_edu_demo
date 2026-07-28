@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111c4
+  bundle: edu_event
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000040: file
+default:
+  field_event_hero:
+    -
+      entity: aa000000-0000-4000-8000-000000000040
+      alt: 'Admitted students at a Pantheon University welcome event'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Admitted Students Day'
+  created:
+    -
+      value: 1779510000
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>Congratulations &mdash; you're in! Admitted Students Day is your chance to picture life as a Panther before you decide. Sit in on a class, meet future classmates, tour a residential house, and talk with faculty and financial-aid counselors.</p><p>Programming runs all day, with breakout sessions by academic interest in the afternoon. Can't make it to campus? A parallel virtual program streams the highlights live.</p>"
+      format: basic_html
+      summary: 'Admitted students sample classes, meet classmates, and tour houses &mdash; in person or livestreamed.'
+  field_event_date:
+    -
+      value: '2026-04-11'
+  field_location:
+    -
+      value: 'Pantheon University, Campus Center'
+  field_virtual_event:
+    -
+      value: false
+  field_next_site:
+    -
+      target_id: edu

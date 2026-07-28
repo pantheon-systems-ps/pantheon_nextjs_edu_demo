@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111c5
+  bundle: edu_event
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000041: file
+default:
+  field_event_hero:
+    -
+      entity: aa000000-0000-4000-8000-000000000041
+      alt: 'Students at the Pantheon University career fair'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Fall Career & Internship Fair'
+  created:
+    -
+      value: 1779505000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>More than 150 employers &mdash; from startups to national labs to nonprofits &mdash; come to campus to meet Pantheon students for internships and full-time roles. Bring copies of your resume and questions; dress is business casual.</p><p>The Career Center offers resume reviews and mock interviews in the two weeks beforehand. Register through the student portal to see the employer list and reserve a spot at company info sessions.</p>"
+      format: basic_html
+      summary: 'Over 150 employers recruit on campus for internships and full-time roles; resume help beforehand.'
+  field_event_date:
+    -
+      value: '2026-09-30'
+  field_location:
+    -
+      value: 'Pantheon University, Recreation Center'
+  field_virtual_event:
+    -
+      value: false
+  field_next_site:
+    -
+      target_id: edu

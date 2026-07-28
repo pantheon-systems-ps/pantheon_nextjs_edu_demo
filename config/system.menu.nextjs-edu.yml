@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+id: nextjs-edu
+label: 'Education Navigation'
+description: 'Primary navigation for the Education Next.js front end.'
+locked: false

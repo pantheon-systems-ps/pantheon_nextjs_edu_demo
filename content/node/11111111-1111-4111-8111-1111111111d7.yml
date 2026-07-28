@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111d7
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-00000000002c: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-00000000002c
+      alt: 'Students studying in the Pantheon University library'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Libraries'
+  created:
+    -
+      value: 1776601100
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/libraries'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>The Pantheon University Libraries hold more than four million volumes across five buildings, from the soaring reading room of the Main Library to specialized collections in science, art, and rare books.</p><h2>Collections &amp; spaces</h2><ul><li>Open stacks and 24-hour study spaces during term</li><li>The Beacon Special Collections &amp; University Archives</li><li>A digital scholarship lab with data, mapping, and media tools</li><li>Group rooms, quiet floors, and a caf&eacute; in every building</li></ul><h2>Help when you need it</h2><p>Subject librarians partner with students and faculty on research, and the interlibrary loan network brings almost any title to your desk within days. Most of the catalog is available online, anywhere, any time.</p>"
+      format: basic_html
+      summary: 'Four million volumes, special collections, a digital scholarship lab, and 24-hour study spaces.'
+  field_next_site:
+    -
+      target_id: edu

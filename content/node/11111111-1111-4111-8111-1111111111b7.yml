@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111b7
+  bundle: article
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000039: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000039
+      alt: 'Visitors in the Pantheon University art museum'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Hartwell Museum unveils a major gift of modern art'
+  created:
+    -
+      value: 1779440000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>The Hartwell Museum of Art has received one of the largest gifts in its history: 120 works of modern and contemporary art from the collection of two longtime Pantheon supporters. The bequest doubles the museum's holdings in postwar painting and photography.</p><p>Selected works go on view this fall in a free exhibition open to the public, with student docents leading weekend tours. \"A teaching museum is only as good as what students can stand in front of,\" the director said. \"This changes what we can teach.\"</p>"
+      format: basic_html
+      summary: 'A 120-work bequest doubles the Hartwell Museum''s modern collection and opens in a free fall show.'
+  field_next_site:
+    -
+      target_id: edu

@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111b9
+  bundle: article
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-00000000003b: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-00000000003b
+      alt: 'Pantheon University graduate research fellows'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Five graduate researchers win national fellowships'
+  created:
+    -
+      value: 1779400000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>Five Pantheon graduate students have been named national research fellows this year, a record for the university. Their projects range from drought-resistant crops to the mathematics of networks and the history of public health.</p><p>The fellowships fund several years of independent research and connect recipients to a national cohort of peers. \"What these students share is the nerve to ask a big question and the rigor to chase it down,\" said the dean of the graduate school.</p>"
+      format: basic_html
+      summary: 'A record five graduate students win national fellowships spanning crops, networks, and public health.'
+  field_next_site:
+    -
+      target_id: edu

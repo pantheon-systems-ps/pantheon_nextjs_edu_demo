@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111dd
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000032: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000032
+      alt: 'Alumni reconnecting at a Pantheon University reunion'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Alumni & Giving'
+  created:
+    -
+      value: 1776601700
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/alumni'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>More than 180,000 Pantheon alumni live and work in every U.S. state and over 140 countries. The alumni network is one of the most valuable things a Pantheon degree gives you &mdash; and it lasts a lifetime.</p><h2>Stay connected</h2><ul><li>Regional alumni clubs and industry networks</li><li>Career mentoring and the online alumni directory</li><li>Reunions, Homecoming, and lifelong learning programs</li></ul><h2>Make a gift</h2><p>Alumni and family generosity funds the financial aid that makes Pantheon need-blind. Every gift &mdash; at any size &mdash; goes to work immediately for students, faculty, and research. This year, giving reached a record high and endowed 40 new scholarships.</p><p>You can direct your gift to financial aid, a school, athletics, or the area of greatest need.</p>"
+      format: basic_html
+      summary: 'A 180,000-strong alumni network, ways to stay connected, and how giving powers need-blind aid.'
+  field_next_site:
+    -
+      target_id: edu

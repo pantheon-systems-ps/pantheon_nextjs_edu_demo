@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_next_site
+    - node.type.edu_event
+  module:
+    - next
+id: node.edu_event.field_next_site
+field_name: field_next_site
+entity_type: node
+bundle: edu_event
+label: 'Next.js site(s)'
+description: 'The decoupled Next.js front end(s) this content belongs to. Drives the Next.js module site resolver (preview/revalidate) and lets each front end scope the content it renders.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:next_site'
+  handler_settings: {  }
+field_type: entity_reference

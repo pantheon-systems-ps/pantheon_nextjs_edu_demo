@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111b8
+  bundle: article
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-00000000003a: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-00000000003a
+      alt: 'Pantheon University study-away students abroad'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Study-away program expands to twelve new cities'
+  created:
+    -
+      value: 1779420000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>Pantheon is adding twelve new study-away sites next year, from semester programs in Nairobi and Seoul to research placements in coastal field stations. The expansion means every undergraduate can spend a term learning somewhere new without paying more than they would on campus.</p><p>\"Financial aid travels with you,\" the dean of the College emphasized. \"That's what makes this equitable.\" Applications open in the fall, and first-year students are encouraged to start planning early with their advisers.</p>"
+      format: basic_html
+      summary: 'Twelve new global sites &mdash; with aid that travels &mdash; put a term abroad within reach for every student.'
+  field_next_site:
+    -
+      target_id: edu

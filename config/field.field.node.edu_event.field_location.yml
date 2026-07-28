@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_location
+    - node.type.edu_event
+id: node.edu_event.field_location
+field_name: field_location
+entity_type: node
+bundle: edu_event
+label: Location
+description: 'Event location (leave blank for virtual events)'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

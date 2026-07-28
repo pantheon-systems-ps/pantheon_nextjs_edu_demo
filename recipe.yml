@@ -1,0 +1,28 @@
+name: 'Pantheon Next.js: Education'
+type: Content
+description: 'Registers the Education Next.js front end (next_site "edu"), its navigation menu, and a distinct set of higher-ed demo content tagged to that front end. Depends on pantheon_nextjs_multi_demo.'
+recipes:
+  - pantheon_nextjs_multi_demo
+input:
+  base_url:
+    data_type: string
+    description: 'Base URL of the Education Next.js front end.'
+    default:
+      source: value
+      value: 'https://nib-edu.ddev.site'
+config:
+  strict: false
+  actions:
+    next.next_site.edu:
+      simpleConfigUpdate:
+        base_url: '${base_url}'
+        preview_url: '${base_url}/api/draft'
+        revalidate_url: '${base_url}/api/revalidate'
+    # Make the Education menu available on the Page type for this front end.
+    node.type.page:
+      simpleConfigUpdate:
+        third_party_settings:
+          menu_ui:
+            available_menus:
+              - nextjs-edu
+            parent: 'nextjs-edu:'

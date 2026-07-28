@@ -1,0 +1,27 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: aa000000-0000-4000-8000-000000000025
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: edu-about.jpg
+  uri:
+    -
+      value: 'public://edu/edu-about.jpg'
+  filemime:
+    -
+      value: image/jpeg
+  filesize:
+    -
+      value: 381892
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1779200000

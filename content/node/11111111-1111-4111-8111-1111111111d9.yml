@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111d9
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-00000000002e: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-00000000002e
+      alt: 'Students at a Pantheon University club fair'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Student Organizations'
+  created:
+    -
+      value: 1776601300
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/campus-life/organizations'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>With more than 400 student organizations, whatever you're into already has a home at Pantheon &mdash; and if it doesn't, you can start it. Clubs are student-led and student-funded through the undergraduate council.</p><h2>Ways to get involved</h2><ul><li>Cultural and identity centers with year-round programming</li><li>Student government, a daily newspaper, and campus radio</li><li>Theater companies, a cappella groups, and orchestras</li><li>Makerspaces, robotics, and entrepreneurship teams</li><li>Club and intramural sports for every skill level</li></ul><h2>Start something new</h2><p>Founding a club takes five members and an idea. The Center for Student Involvement offers seed funding, advising, and space to help new groups get off the ground.</p>"
+      format: basic_html
+      summary: 'More than 400 student-led clubs &mdash; from cultural centers to robotics &mdash; plus support to start your own.'
+  field_next_site:
+    -
+      target_id: edu

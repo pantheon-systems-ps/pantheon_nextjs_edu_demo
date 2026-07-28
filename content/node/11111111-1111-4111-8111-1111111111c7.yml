@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111c7
+  bundle: edu_event
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000043: file
+default:
+  field_event_hero:
+    -
+      entity: aa000000-0000-4000-8000-000000000043
+      alt: 'Students presenting at the Undergraduate Research Symposium'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Undergraduate Research Symposium'
+  created:
+    -
+      value: 1779490000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>Hundreds of Pantheon undergraduates present a year of research at the annual symposium &mdash; poster sessions, talks, and performances spanning the sciences, humanities, and the arts. It's a snapshot of what students discover when they're given real questions and real support.</p><p>The day is free and open to the whole community. Faculty judges award prizes across categories, and the keynote is delivered by a distinguished Pantheon alum working at the frontier of their field.</p>"
+      format: basic_html
+      summary: 'Hundreds of students present a year of research across the sciences, humanities, and arts.'
+  field_event_date:
+    -
+      value: '2026-05-01'
+  field_location:
+    -
+      value: 'Pantheon University, Science Center Atrium'
+  field_virtual_event:
+    -
+      value: false
+  field_next_site:
+    -
+      target_id: edu

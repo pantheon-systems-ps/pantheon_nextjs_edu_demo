@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111c6
+  bundle: edu_event
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000042: file
+default:
+  field_event_hero:
+    -
+      entity: aa000000-0000-4000-8000-000000000042
+      alt: 'The Pantheon University Symphony Orchestra performing'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Autumn Concert: University Symphony Orchestra'
+  created:
+    -
+      value: 1779495000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>The Pantheon University Symphony Orchestra opens its season with an evening of Dvo&#345;&aacute;k and a new work by a graduating composition major. The 90-piece ensemble is made up of students from every school, led by the university's director of orchestral studies.</p><p>Tickets are free for students and available to the public. Doors open at 7 p.m.; the performance begins at 7:30 p.m. A pre-concert talk with the composer starts at 6:45 p.m.</p>"
+      format: basic_html
+      summary: 'The student symphony opens its season with Dvo&#345;&aacute;k and a new work by a senior composer.'
+  field_event_date:
+    -
+      value: '2026-11-07'
+  field_location:
+    -
+      value: 'Pantheon University, Memorial Hall'
+  field_virtual_event:
+    -
+      value: false
+  field_next_site:
+    -
+      target_id: edu

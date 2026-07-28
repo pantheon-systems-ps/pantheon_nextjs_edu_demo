@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111d1
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000026: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000026
+      alt: 'A student and counselor reviewing a Pantheon University application'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How to Apply'
+  created:
+    -
+      value: 1776600500
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/admissions/apply'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>Applying to Pantheon University takes one application and a few supporting documents. We read every file holistically &mdash; your record, your voice, and the context in which you've achieved matter more than any single number.</p><h2>What you'll submit</h2><ul><li>The Common Application or Coalition Application</li><li>Your official high-school transcript</li><li>Two teacher recommendations and one counselor recommendation</li><li>A personal essay and one Pantheon-specific short answer</li></ul><h2>Testing is optional</h2><p>Pantheon is test-optional. Submit SAT or ACT scores only if you feel they add to your story; applications without scores are given equal consideration.</p><h2>Deadlines</h2><ul><li><strong>Early Action:</strong> November 1</li><li><strong>Regular Decision:</strong> January 5</li><li><strong>Transfer applicants:</strong> March 15</li></ul><p>Ready to begin? Create an account, and reach out to your regional admissions officer any time with questions.</p>"
+      format: basic_html
+      summary: 'One application, a test-optional review, and the deadlines you need to apply to Pantheon University.'
+  field_next_site:
+    -
+      target_id: edu

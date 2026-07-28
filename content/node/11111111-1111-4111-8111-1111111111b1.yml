@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111b1
+  bundle: article
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000033: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000033
+      alt: 'A tree-lined Pantheon University campus walkway'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'A clearer picture of how cities cool themselves'
+  created:
+    -
+      value: 1779300000
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>A team at Pantheon's Institute for Climate &amp; Society has mapped how tree canopy, building materials, and street layout combine to shape neighborhood temperatures during heat waves. The findings, drawn from two summers of sensor data across a mid-sized city, suggest that modest, targeted greening can lower peak local temperatures more than previously assumed.</p><p>\"The surprise wasn't that trees help; it's how much the right tree in the right place helps,\" said the study's lead author, an associate professor of environmental science. The group has released its dataset openly so other cities can run the same analysis.</p>"
+      format: basic_html
+      summary: 'A Pantheon climate study maps how greening lowers neighborhood heat, and releases the data openly.'
+  field_next_site:
+    -
+      target_id: edu

@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111c3
+  bundle: edu_event
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-00000000003f: file
+default:
+  field_event_hero:
+    -
+      entity: aa000000-0000-4000-8000-00000000003f
+      alt: 'Homecoming tailgate at Pantheon University'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Homecoming & Family Weekend'
+  created:
+    -
+      value: 1779520000
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>Pantheon's biggest weekend of the year brings alumni, students, and families back to the quad for three days of reunions, tailgates, and the Homecoming football game. Class years ending in 1 and 6 celebrate milestone reunions.</p><p>The weekend includes open classes, house receptions, a student a cappella showcase, and the marching band's halftime show. A full schedule and registration are available online.</p>"
+      format: basic_html
+      summary: 'Three days of reunions, tailgates, and the Homecoming game for alumni, students, and families.'
+  field_event_date:
+    -
+      value: '2026-10-16'
+  field_location:
+    -
+      value: 'Pantheon University, Main Quad'
+  field_virtual_event:
+    -
+      value: false
+  field_next_site:
+    -
+      target_id: edu

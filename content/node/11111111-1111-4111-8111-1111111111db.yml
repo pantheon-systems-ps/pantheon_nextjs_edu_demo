@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111db
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000030: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000030
+      alt: 'Pantheon University leadership in a stately hall'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Leadership & Governance'
+  created:
+    -
+      value: 1776601500
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/about/leadership'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>Pantheon University is led by its president, a provost, and a cabinet of deans, with oversight from an independent Board of Trustees. Shared governance gives faculty, staff, and students a real voice in the direction of the university.</p><h2>University leadership</h2><ul><li><strong>President Adaeze Okafor</strong> &mdash; chief executive of the university</li><li><strong>Office of the Provost</strong> &mdash; academic affairs and faculty</li><li><strong>Deans of the schools and the College</strong></li></ul><h2>Governance</h2><p>The Board of Trustees sets long-term strategy and safeguards the university's mission and finances. The Faculty Senate and the undergraduate and graduate councils shape academic policy and student life. Meeting agendas and annual reports are published for the whole community.</p>"
+      format: basic_html
+      summary: 'The president, provost, deans, and Board of Trustees &mdash; and how shared governance works at Pantheon.'
+  field_next_site:
+    -
+      target_id: edu

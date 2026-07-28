@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111b5
+  bundle: article
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000037: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000037
+      alt: 'Scholarship students with Pantheon University donors'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'A record year for alumni giving fuels 40 new scholarships'
+  created:
+    -
+      value: 1779480000
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>Alumni and families gave a record amount to Pantheon University this year, and nearly all of it is headed straight to students. The gifts endow 40 new scholarships and expand the aid budget that keeps Pantheon need-blind.</p><p>\"Aid is the promise at the center of this place,\" the president said. \"Our alumni just made that promise bigger.\" More than half of the gifts came from donors giving for the first time, many of them recent graduates.</p>"
+      format: basic_html
+      summary: 'Record alumni generosity endows 40 new scholarships and grows the need-blind aid budget.'
+  field_next_site:
+    -
+      target_id: edu

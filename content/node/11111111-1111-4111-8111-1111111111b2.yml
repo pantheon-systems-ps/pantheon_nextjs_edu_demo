@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111b2
+  bundle: article
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000034: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000034
+      alt: 'Researchers in a Pantheon University science lab'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'A new center takes aim at the "undruggable"'
+  created:
+    -
+      value: 1779320000
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>Pantheon has launched a cross-school center focused on the proteins long considered beyond the reach of medicine. Bringing together chemists, computational biologists, and clinicians, the Center for Molecular Frontiers will pursue targets implicated in cancer and neurodegenerative disease that traditional drugs cannot bind.</p><p>\"We're betting that the combination of new chemistry and machine learning finally cracks problems that stalled for decades,\" the center's founding director said. Its first cohort of faculty fellows begins this fall, alongside a graduate training program open across the sciences.</p>"
+      format: basic_html
+      summary: 'A cross-school center pairs new chemistry and machine learning to reach once-undruggable disease targets.'
+  field_next_site:
+    -
+      target_id: edu

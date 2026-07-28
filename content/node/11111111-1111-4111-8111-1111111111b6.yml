@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111b6
+  bundle: article
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000038: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000038
+      alt: 'Solar panels on a Pantheon University rooftop'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Campus reaches carbon-neutral milestone two years early'
+  created:
+    -
+      value: 1779460000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>Pantheon University has met its goal of carbon-neutral campus operations two years ahead of schedule, the result of a decade of investment in geothermal heating, rooftop solar, and a shift to fully electric grounds equipment.</p><p>Students played a central role: an undergraduate research team built the dashboard that tracks building-by-building energy use in real time. \"Sustainability isn't a side project here &mdash; it's a classroom,\" said the university's director of sustainability. The next target is the supply chain and student travel.</p>"
+      format: basic_html
+      summary: 'Geothermal, solar, and a student-built energy dashboard get campus to carbon neutrality early.'
+  field_next_site:
+    -
+      target_id: edu

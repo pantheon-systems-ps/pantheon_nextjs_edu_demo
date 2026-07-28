@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111c2
+  bundle: edu_event
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-00000000003e: file
+default:
+  field_event_hero:
+    -
+      entity: aa000000-0000-4000-8000-00000000003e
+      alt: 'A presidential lecture in a Pantheon University hall'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The Future of Public Research: A Presidential Lecture'
+  created:
+    -
+      value: 1779380000
+  promote:
+    -
+      value: true
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>President Adaeze Okafor delivers Pantheon's annual State of the University address, this year on the future of public research and the university's role in a changing world. A moderated Q&amp;A with students and faculty follows.</p><p>Doors open at 4:30 p.m.; the lecture begins at 5 p.m. A livestream will be available for those who cannot attend in person.</p>"
+      format: basic_html
+      summary: 'The annual presidential address on the future of public research, with a livestream option.'
+  field_event_date:
+    -
+      value: '2026-04-29'
+  field_location:
+    -
+      value: 'Memorial Hall, Pantheon University'
+  field_virtual_event:
+    -
+      value: false
+  field_next_site:
+    -
+      target_id: edu

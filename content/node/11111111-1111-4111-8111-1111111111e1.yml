@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111e1
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000025: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000025
+      alt: 'The Pantheon University main hall'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'About Pantheon University'
+  created:
+    -
+      value: 1776600000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/about'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>Pantheon University is a fictional higher-ed institution used to demo a decoupled Next.js front end backed by a single Drupal 11 content source on Pantheon. Everything you see on this Education site &mdash; pages, news, and events &mdash; is authored once in Drupal and rendered by a Next.js 16 App Router front end over JSON:API.</p><p>This same Drupal backend simultaneously powers a separate e-commerce front end. Each front end only renders the content tagged to it via the Next.js module's per-site association, so one editorial team can serve many distinct experiences from one place.</p>"
+      format: basic_html
+      summary: 'How Pantheon University runs a decoupled Next.js front end on a shared Drupal backend.'
+  field_next_site:
+    -
+      target_id: edu

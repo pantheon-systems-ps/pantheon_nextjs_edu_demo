@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111a1
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000021: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000021
+      alt: 'Diverse students on a Pantheon University admissions tour'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Admissions'
+  created:
+    -
+      value: 1776600100
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/admissions'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>Pantheon University admits students who are curious, driven, and ready to contribute to a community of scholars. We practice need-blind admissions and meet the full demonstrated financial need of every admitted undergraduate, because talent should never be limited by cost.</p><h2>How to apply</h2><p>First-year and transfer applicants apply through the Common Application. Your file includes your transcript, two teacher recommendations, and a personal essay. Standardized testing is optional; submit scores only if you feel they strengthen your application.</p><h2>Key dates</h2><ul><li><strong>Early Action:</strong> November 1</li><li><strong>Regular Decision:</strong> January 5</li><li><strong>Financial aid materials:</strong> February 1</li></ul><p>Questions? The admissions team hosts weekly virtual information sessions and campus tours year-round.</p>"
+      format: basic_html
+      summary: 'Need-blind admissions, how to apply, and key deadlines for first-year and transfer students.'
+  field_next_site:
+    -
+      target_id: edu

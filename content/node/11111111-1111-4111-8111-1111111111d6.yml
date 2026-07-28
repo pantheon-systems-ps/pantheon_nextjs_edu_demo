@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111d6
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-00000000002b: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-00000000002b
+      alt: 'Students crossing the Pantheon University quad'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Schools & Colleges'
+  created:
+    -
+      value: 1776601000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/academics/schools'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>Pantheon University is organized into one undergraduate college and a set of graduate and professional schools, each with its own faculty, traditions, and research strengths &mdash; but all sharing one campus and one commitment to the liberal arts.</p><h2>Our schools</h2><ul><li><strong>The College</strong> &mdash; undergraduate education across the arts and sciences</li><li><strong>Graduate School of Arts &amp; Sciences</strong> &mdash; Ph.D. and master's study</li><li><strong>School of Engineering &amp; Applied Sciences</strong></li><li><strong>School of Public Health</strong></li><li><strong>School of Education</strong></li></ul><h2>One university, many doors</h2><p>Courses, libraries, and centers are open across schools, so an undergraduate can take a graduate seminar and a public-health student can collaborate with engineers. That porousness is the point.</p>"
+      format: basic_html
+      summary: 'The College plus Pantheon''s graduate and professional schools &mdash; one campus, open across boundaries.'
+  field_next_site:
+    -
+      target_id: edu

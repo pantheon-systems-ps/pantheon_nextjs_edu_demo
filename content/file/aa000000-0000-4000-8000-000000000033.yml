@@ -1,0 +1,27 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: aa000000-0000-4000-8000-000000000033
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: edu-city-trees.jpg
+  uri:
+    -
+      value: 'public://edu/edu-city-trees.jpg'
+  filemime:
+    -
+      value: image/jpeg
+  filesize:
+    -
+      value: 554337
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1779200000

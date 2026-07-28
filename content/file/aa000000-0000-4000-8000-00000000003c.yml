@@ -1,0 +1,27 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: aa000000-0000-4000-8000-00000000003c
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: edu-ai-classroom.jpg
+  uri:
+    -
+      value: 'public://edu/edu-ai-classroom.jpg'
+  filemime:
+    -
+      value: image/jpeg
+  filesize:
+    -
+      value: 301065
+  status:
+    -
+      value: true
+  created:
+    -
+      value: 1779200000

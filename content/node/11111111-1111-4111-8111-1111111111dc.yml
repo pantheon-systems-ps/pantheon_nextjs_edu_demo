@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111dc
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000031: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000031
+      alt: 'A historic Pantheon University hall established 1891'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Our History'
+  created:
+    -
+      value: 1776601600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/about/history'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>Pantheon University was founded in 1891 by a group of teachers and civic leaders who believed a rigorous education should be open to anyone willing to work for it. That founding conviction &mdash; excellence without exclusion &mdash; still shapes the university today.</p><h2>Milestones</h2><ul><li><strong>1891</strong> &mdash; Pantheon opens with 42 students and seven faculty</li><li><strong>1924</strong> &mdash; The Main Library and its reading room are dedicated</li><li><strong>1968</strong> &mdash; The graduate schools are established</li><li><strong>2004</strong> &mdash; Pantheon adopts need-blind, loan-free admissions</li><li><strong>2026</strong> &mdash; Applied AI joins the core undergraduate curriculum</li></ul><h2>A campus that grew with its ideas</h2><p>From a single hall on the quad, Pantheon has grown into five schools and a research enterprise spanning the sciences, humanities, and public life &mdash; while keeping the small seminars and residential houses that have always defined it.</p>"
+      format: basic_html
+      summary: 'From 42 students in 1891 to five schools today &mdash; the milestones that shaped Pantheon University.'
+  field_next_site:
+    -
+      target_id: edu

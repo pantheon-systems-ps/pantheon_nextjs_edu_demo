@@ -1,0 +1,41 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 21111111-1111-4111-8111-bbbb00000004
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    21111111-1111-4111-8111-aaaa00000001: menu_link_content
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Alumni & Giving'
+  menu_name:
+    -
+      value: nextjs-edu
+  link:
+    -
+      uri: 'internal:/alumni'
+      title: ''
+      options: {  }
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 3
+  parent:
+    -
+      value: 'menu_link_content:21111111-1111-4111-8111-aaaa00000001'
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true

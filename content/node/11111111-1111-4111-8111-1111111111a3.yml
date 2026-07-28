@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111a3
+  bundle: page
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000023: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000023
+      alt: 'Pantheon University researchers collaborating on data'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Research'
+  created:
+    -
+      value: 1776600300
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: '/research'
+      langcode: en
+      pathauto: 0
+  body:
+    -
+      value: "<p>Research at Pantheon spans the lab bench, the library, and the field. Our faculty and students pursue questions that matter, from climate resilience and public health to artificial intelligence, democracy, and the future of work, often across traditional disciplinary lines.</p><h2>Centers &amp; institutes</h2><ul><li>Institute for Climate &amp; Society</li><li>Center for Applied AI</li><li>Pantheon Public Health Initiative</li><li>Humanities Lab</li></ul><h2>Undergraduate research</h2><p>More than two-thirds of Pantheon undergraduates work on funded research before they graduate, with summer fellowships that turn a question into a published result.</p>"
+      format: basic_html
+      summary: 'Cross-disciplinary research across climate, public health, AI, and the humanities.'
+  field_next_site:
+    -
+      target_id: edu

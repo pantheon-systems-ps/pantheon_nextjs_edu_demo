@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11111111-1111-4111-8111-1111111111b3
+  bundle: article
+  default_langcode: en
+  depends:
+    aa000000-0000-4000-8000-000000000035: file
+default:
+  field_image:
+    -
+      entity: aa000000-0000-4000-8000-000000000035
+      alt: 'First-generation students on the Pantheon University campus'
+      title: ''
+      width: 1024
+      height: 1024
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'First-generation scholars find their footing, and their voice'
+  created:
+    -
+      value: 1779340000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: ''
+      langcode: en
+      pathauto: 1
+  body:
+    -
+      value: "<p>When she arrived on campus, she was the first in her family to attend college and wasn't sure she belonged. Two years later she runs a peer-mentoring network that has paired hundreds of first-generation students with faculty and alumni guides.</p><p>Pantheon's First-Gen Initiative now spans pre-orientation, dedicated advising, and a summer bridge program. \"Belonging isn't a banner you hang up,\" she said. \"It's the people who answer your questions at 10 p.m. before a problem set is due.\" The program's retention numbers have climbed every year since it began.</p>"
+      format: basic_html
+      summary: 'A student-led mentoring network is reshaping the first-generation experience at Pantheon.'
+  field_next_site:
+    -
+      target_id: edu
